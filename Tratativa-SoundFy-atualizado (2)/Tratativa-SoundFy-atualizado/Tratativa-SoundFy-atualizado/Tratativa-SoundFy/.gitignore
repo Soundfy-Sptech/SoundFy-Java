@@ -1,0 +1,11 @@
+# Segredos e configurações locais
+../.env
+.env.*
+!.env.example
+
+# Build e IDE
+target/
+.idea/
+*.iml
+*.log
+.DS_Store
